@@ -1,0 +1,28 @@
+.canvas {
+  display: flex;
+  justify-content: center;
+  background-image: url('../../assets/canvas2.jpg');
+  background-position: center center;
+  width: 100%;
+  aspect-ratio: 32/10;
+  margin-top: 5vw;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: transparent;
+}
+
+.header__name-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 1024px) {
+  .canvas {
+    margin-top: 6.5vw;
+  }
+}
+@media (max-width: 576px) {
+  .canvas {
+    margin-top: 60px;
+  }
+}

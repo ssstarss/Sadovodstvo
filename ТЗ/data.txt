@@ -1,0 +1,8 @@
+EmailJS 
+Login  snt22request@gmail.com
+Password  cyn22request
+
+SERVICE_ID = 'service_uevqigk'
+TEMPLATE_ID = 'template_nc0be5s'
+USER_ID = 'jGdUFj8WVa-d2jFyy'
+

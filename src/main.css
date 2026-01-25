@@ -1,0 +1,106 @@
+html {
+  scroll-behavior: smooth;
+}
+.root {
+  margin: 0px;
+  width: 100%;
+}
+body {
+  width: 100%;
+  margin: auto;
+}
+
+@font-face {
+  font-family: 'VinSlabPro';
+  src: url('./assets/fonts/VinSlabPro-Light_0.ttf');
+}
+
+h1 {
+  color: #000000;
+  font-size: 5.5vw;
+  font-family: 'VinSlabPro', Arial, sans-serif;
+  line-height: 1;
+  font-weight: 400;
+  margin: 0px;
+}
+
+h2 {
+  color: #000000;
+  font-size: 3.4vw;
+  font-family: 'VinSlabPro', Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  margin: 10px;
+}
+h3 {
+  color: #000000;
+  font-size: 1.7vw;
+  font-family: 'Arial', Arial, sans-serif;
+  line-height: 1;
+  font-weight: 300;
+  margin: 0;
+}
+h4 {
+  color: #000000;
+  font-size: 24px;
+  font-family: 'Arial', Arial, sans-serif;
+  line-height: 1;
+  font-weight: 300;
+  margin: 5px;
+}
+
+h5 {
+  color: #000000;
+  font-size: 18px;
+  font-family: 'Arial', Arial, sans-serif;
+  line-height: 1;
+  font-weight: 300;
+  margin: 5px;
+}
+a {
+  font-family: 'Arial', Arial, sans-serif;
+}
+p {
+  margin: 5px;
+  font-family: 'Arial', Arial, sans-serif;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 7vw;
+  }
+
+  h2 {
+    font-size: 6vw;
+  }
+
+  h3 {
+    font-size: 2.5vw;
+  }
+
+  h4 {
+    font-size: 16px;
+  }
+
+  h5 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 7vw;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  h4 {
+    font-size: 16px;
+  }
+
+  h5 {
+    font-size: 16px;
+  }
+}

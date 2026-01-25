@@ -1,0 +1,64 @@
+{
+  "name": "sadovodstvo",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssstarss/Sadovodstvo.git"
+  },
+  "author": "s.s.star",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ssstarss/Sadovodstvo/issues"
+  },
+  "homepage": "https://github.com/ssstarss/Sadovodstvo#readme",
+  "description": "",
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack-dev-server",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint --ext .ts --fix",
+    "format": "prettier **/*.{ts,css} --write"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@types/react-router-hash-link": "^2.4.9",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "classnames": "^2.5.1",
+    "css-loader": "^7.1.2",
+    "dotenv": "^16.6.1",
+    "dotenv-webpack": "^8.1.1",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-airbnb-typescript": "^18.0.0",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-plugin-prettier": "^5.2.3",
+    "favicons-webpack-plugin": "^6.0.1",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.6.3",
+    "normalize.css": "^8.0.1",
+    "postcss-loader": "^8.1.1",
+    "prettier": "^3.4.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.11.0",
+    "sass": "^1.97.2",
+    "sass-loader": "^16.0.6",
+    "style-loader": "^4.0.0",
+    "svg-inline-loader": "^0.8.2",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.7.3",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "react-router-dom": "^6.25.0",
+    "react-router-hash-link": "^2.4.3"
+  }
+}
